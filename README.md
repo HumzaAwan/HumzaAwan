@@ -1,3 +1,64 @@
+ <div align="center">
+
+# MUHAMMAD HUMZA
+
+### AI/ML ENGINEER | AGENTIC AI | LLM SYSTEMS
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Engineering+Intelligent+AI+Systems;Building+Agentic+AI+%26+Multi-Agent+Workflows;LLMs+%7C+MCP+%7C+RAG+%7C+Voice+AI;Turning+Complex+Ideas+Into+Production+Systems" />
+
+<br/>
+
+<a href="https://github.com/HumzaAwan">
+<img src="https://img.shields.io/badge/GitHub-HumzaAwan-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=080B16"/>
+</a>
+<a href="https://www.linkedin.com/in/muhammad-humza-b53b0524a/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=080B16"/>
+</a>
+<a href="mailto:humzaawan02@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=080B16"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=HumzaAwan&style=for-the-badge&color=00D9FF&label=PROFILE+VISITORS"/>
+
+</div>
+
+---
+
+## `whoami`
+
+I'm an **AI/ML Engineer** focused on designing, engineering, and deploying intelligent systems that solve real-world problems.
+
+My work spans production-grade AI applications, LLM-powered agents, retrieval architectures, real-time voice systems, and predictive machine learning.
+
+I enjoy going beyond model experimentation: designing the architecture, engineering the backend, integrating intelligent workflows, and making systems reliable in production.
+
+**Currently exploring:**
+
+- Agentic AI and autonomous workflows
+- Model Context Protocol (MCP) and tool integration
+- Multi-agent architectures and orchestration
+- Production LLM systems and inference optimization
+- Scalable AI infrastructure and backend engineering
+
+> Good AI engineering isn't just about making models work. It's about making entire systems work.
+
+---
+
+## `what_i_build`
+
+| Domain | Engineering Focus |
+|:---|:---|
+| Agentic AI | Tool orchestration, autonomous agents, multi-agent workflows |
+| LLM Engineering | Model integration, structured outputs, inference pipelines |
+| RAG Systems | Hybrid retrieval, embeddings, reranking, semantic search |
+| Voice AI | Real-time speech processing, conversational agents, STT/TTS |
+| Machine Learning | Predictive modelling, deep learning, applied ML |
+| AI Backend Systems | APIs, asynchronous processing, streaming, observability |
+
+---
+
 ## `tech_stack`
 
 ### Languages & Query Technologies
@@ -80,7 +141,6 @@
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
 <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/NVIDIA_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
 </p>
@@ -97,3 +157,117 @@
 <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </p>
+
+---
+
+## `engineering_experience`
+
+### Production AI Systems
+
+- Engineered real-time AI voice agents with dynamic orchestration across 18+ tools.
+- Built speech pipelines using Faster Whisper, VAD, TTS, and WebSockets.
+- Developed AI-powered automation for dispatch, scheduling, and conversational workflows.
+- Integrated Twilio-based inbound and outbound calling automation.
+
+### Retrieval & Knowledge Systems
+
+- Built hybrid RAG pipelines combining semantic and keyword retrieval.
+- Worked with document ingestion, hierarchical chunking, embeddings, and reranking.
+- Developed LLM-powered knowledge assistants for domain-specific applications.
+
+### Applied Machine Learning
+
+- Developed predictive models for ETA estimation, forecasting, and operational optimization.
+- Worked with NLP, computer vision, deep learning, and multimodal systems.
+- Integrated ML models into full-stack applications and production workflows.
+
+---
+
+## `currently_exploring`
+
+```python
+class CurrentFocus:
+
+    def __init__(self):
+        self.primary = "Agentic AI"
+        self.exploring = [
+            "Model Context Protocol (MCP)",
+            "Multi-Agent Systems",
+            "Agent Orchestration",
+            "Production LLM Architecture",
+            "AI Infrastructure"
+        ]
+
+    def objective(self):
+        return "Build intelligent systems that scale."
+
+
+if __name__ == "__main__":
+    humza = CurrentFocus()
+    print(humza.objective())
+```
+
+---
+
+## `featured_projects`
+
+I'm particularly interested in engineering systems that combine intelligent reasoning, automation, and reliable backend infrastructure.
+
+- **AI Voice Agents:** Real-time conversational automation with speech processing and dynamic tool execution.
+- **Personal Finance AI:** Stateful LangGraph agents, hybrid RAG, FastAPI, Redis, and compliance guardrails.
+- **Predictive ML Systems:** ETA prediction, operational forecasting, and intelligent scheduling.
+- **Multimodal AI:** Combining language, vision, and structured data for practical applications.
+
+---
+
+## `github_activity`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HumzaAwan&show_icons=true&theme=transparent&hide_border=true&title_color=00D9FF&icon_color=00D9FF&text_color=9CA3AF&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HumzaAwan&layout=compact&theme=transparent&hide_border=true&title_color=00D9FF&text_color=9CA3AF"/>
+
+<br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=HumzaAwan&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF"/>
+
+</div>
+
+---
+
+## `open_to_collaborate`
+
+I'm always interested in connecting with engineers, developers, and builders who enjoy solving challenging problems.
+
+**Let's collaborate on:**
+
+- Open-source AI/ML projects.
+- Agentic AI and multi-agent architectures.
+- LLM-powered applications and RAG systems.
+- AI automation and intelligent workflows.
+- Interesting engineering experiments and research.
+
+Whether you're building an AI product, exploring a new architecture, or experimenting with something unconventional, I'd love to exchange ideas and build together.
+
+---
+
+## `a_little_about_me`
+
+- I enjoy turning complex technical ideas into working systems.
+- I like experimenting with new architectures and engineering approaches.
+- I believe there's always something new to learn in AI.
+
+**Fun fact:** I sometimes start with a tiny AI experiment and somehow end up architecting an entire distributed system. Scope creep, but make it intelligent.
+
+---
+
+<div align="center">
+
+### `while(alive) { keep_building(); }`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:003B55,100:00D9FF&height=120&section=footer"/>
+
+**BUILD · EXPERIMENT · DEPLOY · REPEAT**
+
+</div>
