@@ -26,7 +26,7 @@
 
 ---
 
-## `whoami`
+## `who_am_i`
 
 I'm an **AI/ML Engineer** focused on designing, engineering, and deploying intelligent systems that solve real-world problems.
 
